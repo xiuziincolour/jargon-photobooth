@@ -1,0 +1,7 @@
+{
+  "name": "Retro Booth",
+  "description": "A nostalgic, interactive photo booth experience capturing moments in vintage styles.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

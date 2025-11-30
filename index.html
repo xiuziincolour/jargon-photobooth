@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Retro Booth</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Playfair+Display:wght@700&display=swap');
+      
+      body {
+        margin: 0;
+        background-color: #1a1a1a;
+        font-family: 'Courier Prime', monospace;
+      }
+
+      /* Custom animations */
+      @keyframes flash {
+        0% { opacity: 1; }
+        100% { opacity: 0; }
+      }
+      .animate-flash {
+        animation: flash 0.5s ease-out forwards;
+      }
+
+      @keyframes slideUp {
+        from { transform: translateY(100%); }
+        to { transform: translateY(0); }
+      }
+
+      .photo-strip-shadow {
+        box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+      }
+      
+      /* Curtain texture overlay */
+      .curtain-texture {
+        background-image: repeating-linear-gradient(90deg, 
+          rgba(0,0,0,0.2) 0px, 
+          rgba(0,0,0,0.2) 20px, 
+          rgba(0,0,0,0.4) 40px
+        );
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
